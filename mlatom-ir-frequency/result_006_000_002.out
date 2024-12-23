@@ -1,0 +1,126 @@
+
+
+  !---------------------------------------------------------------------------!
+  !                                                                           !
+  !     MLatom: a Package for Atomistic Simulations with Machine Learning     !
+  !                             MLatom 3.16.2                                 !
+  !                                   @                                       !
+  !                 Xiamen Atomistic Computing Suite (XACS)                   !
+  !                                                                           !
+  !                http://mlatom.com/ @ https://XACScloud.com                 !
+  !                                                                           !
+  !            MIT License (modified to request proper citations)             !
+  !                   Copyright (c) 2013- Pavlo O. Dral                       !
+  !                           http://dr-dral.com/                             !
+  !                                                                           !
+  ! Permission is hereby granted, free of charge, to any person obtaining a   !
+  ! copy of this software and associated documentation files (the "Software"),!
+  ! to deal in the Software without restriction, including without limitation !
+  ! the rights to use, copy, modify, merge, publish, distribute, sublicense,  !
+  ! and/or sell copies of the Software, and to permit persons to whom the     !
+  ! Software is furnished to do so, subject to the following conditions:      !
+  !                                                                           !
+  ! The above copyright notice and this permission notice shall be included   !
+  ! in all copies or substantial portions of the Software.                    !
+  ! When this Software or its derivatives are used                            !
+  ! in scientific publications, it shall be cited as:                         !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Mario Barbatti, Olexandr Isayev, Cheng Wang, Bao-Xin Xue,                 !
+  ! Max Pinheiro Jr, Yuming Su, Yiheng Dai, Yangtao Chen, Lina Zhang,         !
+  ! Shuang Zhang, Arif Ullah, Quanhao Zhang, Yanchi Ou.                       !
+  ! J. Chem. Theory Comput. 2024, 20, 1193-1213.                              !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Bao-Xin Xue, Mikolaj Martyka, Max Pinheiro Jr, Yuming Su, Yiheng Dai,     !
+  ! Yangtao Chen, Shuang Zhang, Lina Zhang, Arif Ullah, Quanhao Zhang,        !
+  ! Sebastian V. Pios, Yanchi Ou, Matheus O. Bispo, Vignesh B. Kumar,         !
+  ! Xin-Yu Tong,                                                              !
+  ! MLatom: A Package for Atomistic Simulations with Machine Learning,        !
+  ! version 3.16.2, Xiamen University, Xiamen, China, 2013-2024.              !
+  !                                                                           !
+  ! The citations for MLatom's interfaces and features shall be eventually    !
+  ! included too. See header.py, ref.json and http://mlatom.com.              !
+  !                                                                           !
+  ! THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS   !
+  ! OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF                !
+  ! MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN !
+  ! NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,  !
+  ! DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR     !
+  ! OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE !
+  ! USE OR OTHER DEALINGS IN THE SOFTWARE.                                    !
+  !                                                                           !
+  !---------------------------------------------------------------------------!
+
+
+ ============================================================================== 
+ MLatom started on 23.12.2024 at 05:16:03
+        with the following options:
+        /scratch/20cy91r19/playground/mlatom-dev/mlatom/mlatom/MLatom.py result_006_000_002.inp
+
+        Input file content:
+ ______________________________________________________________________________ 
+ir
+AIQM2
+xyzfile=result_006_000_002.xyz
+ ______________________________________________________________________________ 
+ ============================================================================== 
+ ============================================================================== 
+                      Vibration analysis for molecule      1
+ ============================================================================== 
+ Multiplicity: 1
+ This is a nonlinear molecule
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1        163.5838          1.0295             0.0162               121.2341
+     2        188.5633          2.5077             0.0525                86.5701
+     3        242.0490          1.0683             0.0369               192.9428
+     4        258.6905          1.5012             0.0592               445.1755
+     5        493.6092          1.0790             0.1549                18.9093
+     6        666.3866          1.0326             0.2702               147.3459
+     7       1632.4035          1.0761             1.6895                90.6444
+     8       1671.5523          1.0832             1.7832               198.6568
+     9       3732.4107          1.0536             8.6477               211.4031
+    10       3806.0412          1.0452             8.9204                14.9264
+    11       3903.7328          1.0815             9.7101                28.2290
+    12       3925.6616          1.0739             9.7512                41.7891
+ Scale frequencies linearly
+ Scaling factor: 0.962
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1        157.3676          1.0295             0.0162               121.2341
+     2        181.3979          2.5077             0.0525                86.5701
+     3        232.8511          1.0683             0.0369               192.9428
+     4        248.8603          1.5012             0.0592               445.1755
+     5        474.8521          1.0790             0.1549                18.9093
+     6        641.0639          1.0326             0.2702               147.3459
+     7       1570.3722          1.0761             1.6895                90.6444
+     8       1608.0333          1.0832             1.7832               198.6568
+     9       3590.5791          1.0536             8.6477               211.4031
+    10       3661.4116          1.0452             8.9204                14.9264
+    11       3755.3910          1.0815             9.7101                28.2290
+    12       3776.4865          1.0739             9.7512                41.7891
+ ============================================================================== 
+                      Thermochemistry for molecule      1
+ ============================================================================== 
+ Standard deviation of NN contribution    :      0.00015470 Hartree         0.09707 kcal/mol
+ NN contribution                          :   -142.62673706 Hartree
+ GFN2-xTB* contribution                   :    -10.14767090 Hartree
+ D4 contribution                          :     -0.00014074 Hartree
+ Total energy                             :   -152.77454870 Hartree
+
+ ZPE-exclusive internal energy at      0 K:      -152.77455 Hartree
+ Zero-point vibrational energy            :         0.04712 Hartree
+ Internal energy                  at   0 K:      -152.72743 Hartree
+ Enthalpy                         at 298 K:      -152.72112 Hartree
+ Gibbs free energy                at 298 K:      -152.75291 Hartree
+
+ Atomization enthalpy             at   0 K:         1.03020 Hartree       646.45969 kcal/mol
+ ZPE-exclusive atomization energy at   0 K:         1.07732 Hartree       676.02982 kcal/mol
+ Heat of formation                at 298 K:        -0.51611 Hartree      -323.86133 kcal/mol
+
+ ============================================================================== 
+ Wall-clock time: 10.28 s (0.17 min, 0.00 hours)
+
+ MLatom terminated on 23.12.2024 at 05:16:13
+ ============================================================================== 

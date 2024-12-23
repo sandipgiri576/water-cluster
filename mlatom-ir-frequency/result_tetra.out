@@ -1,0 +1,162 @@
+
+
+  !---------------------------------------------------------------------------!
+  !                                                                           !
+  !     MLatom: a Package for Atomistic Simulations with Machine Learning     !
+  !                             MLatom 3.16.2                                 !
+  !                                   @                                       !
+  !                 Xiamen Atomistic Computing Suite (XACS)                   !
+  !                                                                           !
+  !                http://mlatom.com/ @ https://XACScloud.com                 !
+  !                                                                           !
+  !            MIT License (modified to request proper citations)             !
+  !                   Copyright (c) 2013- Pavlo O. Dral                       !
+  !                           http://dr-dral.com/                             !
+  !                                                                           !
+  ! Permission is hereby granted, free of charge, to any person obtaining a   !
+  ! copy of this software and associated documentation files (the "Software"),!
+  ! to deal in the Software without restriction, including without limitation !
+  ! the rights to use, copy, modify, merge, publish, distribute, sublicense,  !
+  ! and/or sell copies of the Software, and to permit persons to whom the     !
+  ! Software is furnished to do so, subject to the following conditions:      !
+  !                                                                           !
+  ! The above copyright notice and this permission notice shall be included   !
+  ! in all copies or substantial portions of the Software.                    !
+  ! When this Software or its derivatives are used                            !
+  ! in scientific publications, it shall be cited as:                         !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Mario Barbatti, Olexandr Isayev, Cheng Wang, Bao-Xin Xue,                 !
+  ! Max Pinheiro Jr, Yuming Su, Yiheng Dai, Yangtao Chen, Lina Zhang,         !
+  ! Shuang Zhang, Arif Ullah, Quanhao Zhang, Yanchi Ou.                       !
+  ! J. Chem. Theory Comput. 2024, 20, 1193-1213.                              !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Bao-Xin Xue, Mikolaj Martyka, Max Pinheiro Jr, Yuming Su, Yiheng Dai,     !
+  ! Yangtao Chen, Shuang Zhang, Lina Zhang, Arif Ullah, Quanhao Zhang,        !
+  ! Sebastian V. Pios, Yanchi Ou, Matheus O. Bispo, Vignesh B. Kumar,         !
+  ! Xin-Yu Tong,                                                              !
+  ! MLatom: A Package for Atomistic Simulations with Machine Learning,        !
+  ! version 3.16.2, Xiamen University, Xiamen, China, 2013-2024.              !
+  !                                                                           !
+  ! The citations for MLatom's interfaces and features shall be eventually    !
+  ! included too. See header.py, ref.json and http://mlatom.com.              !
+  !                                                                           !
+  ! THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS   !
+  ! OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF                !
+  ! MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN !
+  ! NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,  !
+  ! DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR     !
+  ! OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE !
+  ! USE OR OTHER DEALINGS IN THE SOFTWARE.                                    !
+  !                                                                           !
+  !---------------------------------------------------------------------------!
+
+
+ ============================================================================== 
+ MLatom started on 23.12.2024 at 01:00:08
+        with the following options:
+        /scratch/20cy91r19/playground/mlatom-dev/mlatom/mlatom/MLatom.py result_tetra.inp
+
+        Input file content:
+ ______________________________________________________________________________ 
+ir
+AIQM2
+xyzfile=result_tetra.xyz
+ ______________________________________________________________________________ 
+ ============================================================================== 
+ ============================================================================== 
+                      Vibration analysis for molecule      1
+ ============================================================================== 
+ Multiplicity: 1
+ This is a nonlinear molecule
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1         63.7018          4.9006             0.0117                 0.0000
+     2         92.3985          7.8092             0.0393                 1.8124
+     3        221.7177          6.2646             0.1814                 0.0000
+     4        249.2187          4.3789             0.1602                20.0715
+     5        249.2209          4.3810             0.1603                20.0827
+     6        253.2868          1.4945             0.0565                57.9915
+     7        257.9621          2.1329             0.0836                20.5965
+     8        280.7761          1.1686             0.0543               303.5247
+     9        280.8019          1.1684             0.0543               303.5244
+    10        326.1464          1.1479             0.0719                 0.0000
+    11        429.8416          1.0533             0.1147                 0.0000
+    12        475.0211          1.0846             0.1442                44.6686
+    13        475.0340          1.0846             0.1442                44.6710
+    14        481.5640          1.0227             0.1397                69.0466
+    15        788.5056          1.0813             0.3961               380.6872
+    16        848.3778          1.0396             0.4409               314.8431
+    17        848.3792          1.0396             0.4409               314.8450
+    18       1005.2570          1.0375             0.6177                 0.0000
+    19       1667.7856          1.0807             1.7711               306.6788
+    20       1677.4595          1.0740             1.7806               164.2362
+    21       1677.4607          1.0740             1.7806               164.2372
+    22       1711.8889          1.0665             1.8415                 0.0000
+    23       3396.2279          1.0636             7.2282                 0.0009
+    24       3475.4176          1.0618             7.5561              1232.7009
+    25       3475.4184          1.0618             7.5561              1232.7013
+    26       3516.6072          1.0602             7.7251                67.0590
+    27       3893.7196          1.0669             9.5300                43.3917
+    28       3896.7619          1.0678             9.5528                35.9155
+    29       3896.7799          1.0678             9.5528                35.9117
+    30       3899.9223          1.0683             9.5735                 0.0008
+ Scale frequencies linearly
+ Scaling factor: 0.962
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1         61.2811          4.9006             0.0117                 0.0000
+     2         88.8874          7.8092             0.0393                 1.8124
+     3        213.2924          6.2646             0.1814                 0.0000
+     4        239.7484          4.3789             0.1602                20.0715
+     5        239.7505          4.3810             0.1603                20.0827
+     6        243.6619          1.4945             0.0565                57.9915
+     7        248.1595          2.1329             0.0836                20.5965
+     8        270.1066          1.1686             0.0543               303.5247
+     9        270.1314          1.1684             0.0543               303.5244
+    10        313.7528          1.1479             0.0719                 0.0000
+    11        413.5076          1.0533             0.1147                 0.0000
+    12        456.9703          1.0846             0.1442                44.6686
+    13        456.9827          1.0846             0.1442                44.6710
+    14        463.2646          1.0227             0.1397                69.0466
+    15        758.5424          1.0813             0.3961               380.6872
+    16        816.1394          1.0396             0.4409               314.8431
+    17        816.1408          1.0396             0.4409               314.8450
+    18        967.0572          1.0375             0.6177                 0.0000
+    19       1604.4097          1.0807             1.7711               306.6788
+    20       1613.7160          1.0740             1.7806               164.2362
+    21       1613.7172          1.0740             1.7806               164.2372
+    22       1646.8371          1.0665             1.8415                 0.0000
+    23       3267.1712          1.0636             7.2282                 0.0009
+    24       3343.3517          1.0618             7.5561              1232.7009
+    25       3343.3525          1.0618             7.5561              1232.7013
+    26       3382.9761          1.0602             7.7251                67.0590
+    27       3745.7583          1.0669             9.5300                43.3917
+    28       3748.6849          1.0678             9.5528                35.9155
+    29       3748.7023          1.0678             9.5528                35.9117
+    30       3751.7253          1.0683             9.5735                 0.0008
+ ============================================================================== 
+                      Thermochemistry for molecule      1
+ ============================================================================== 
+ Standard deviation of NN contribution    :      0.00018247 Hartree         0.11450 kcal/mol
+ NN contribution                          :   -285.25658112 Hartree
+ GFN2-xTB* contribution                   :    -20.32092326 Hartree
+ D4 contribution                          :     -0.00062338 Hartree
+ Total energy                             :   -305.57812780 Hartree
+
+ ZPE-exclusive internal energy at      0 K:      -305.57813 Hartree
+ Zero-point vibrational energy            :         0.09981 Hartree
+ Internal energy                  at   0 K:      -305.47832 Hartree
+ Enthalpy                         at 298 K:      -305.46798 Hartree
+ Gibbs free energy                at 298 K:      -305.51096 Hartree
+
+ Atomization enthalpy             at   0 K:         2.08386 Hartree      1307.64264 kcal/mol
+ ZPE-exclusive atomization energy at   0 K:         2.18367 Hartree      1370.27624 kcal/mol
+ Heat of formation                at 298 K:        -1.05796 Hartree      -663.87915 kcal/mol
+
+ ============================================================================== 
+ Wall-clock time: 14.90 s (0.25 min, 0.00 hours)
+
+ MLatom terminated on 23.12.2024 at 01:00:23
+ ============================================================================== 

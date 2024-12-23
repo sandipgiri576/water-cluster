@@ -1,0 +1,235 @@
+
+
+  !---------------------------------------------------------------------------!
+  !                                                                           !
+  !     MLatom: a Package for Atomistic Simulations with Machine Learning     !
+  !                             MLatom 3.16.2                                 !
+  !                                   @                                       !
+  !                 Xiamen Atomistic Computing Suite (XACS)                   !
+  !                                                                           !
+  !                http://mlatom.com/ @ https://XACScloud.com                 !
+  !                                                                           !
+  !            MIT License (modified to request proper citations)             !
+  !                   Copyright (c) 2013- Pavlo O. Dral                       !
+  !                           http://dr-dral.com/                             !
+  !                                                                           !
+  ! Permission is hereby granted, free of charge, to any person obtaining a   !
+  ! copy of this software and associated documentation files (the "Software"),!
+  ! to deal in the Software without restriction, including without limitation !
+  ! the rights to use, copy, modify, merge, publish, distribute, sublicense,  !
+  ! and/or sell copies of the Software, and to permit persons to whom the     !
+  ! Software is furnished to do so, subject to the following conditions:      !
+  !                                                                           !
+  ! The above copyright notice and this permission notice shall be included   !
+  ! in all copies or substantial portions of the Software.                    !
+  ! When this Software or its derivatives are used                            !
+  ! in scientific publications, it shall be cited as:                         !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Mario Barbatti, Olexandr Isayev, Cheng Wang, Bao-Xin Xue,                 !
+  ! Max Pinheiro Jr, Yuming Su, Yiheng Dai, Yangtao Chen, Lina Zhang,         !
+  ! Shuang Zhang, Arif Ullah, Quanhao Zhang, Yanchi Ou.                       !
+  ! J. Chem. Theory Comput. 2024, 20, 1193-1213.                              !
+  !                                                                           !
+  ! Pavlo O. Dral, Fuchun Ge, Yi-Fan Hou, Peikun Zheng, Yuxinxin Chen,        !
+  ! Bao-Xin Xue, Mikolaj Martyka, Max Pinheiro Jr, Yuming Su, Yiheng Dai,     !
+  ! Yangtao Chen, Shuang Zhang, Lina Zhang, Arif Ullah, Quanhao Zhang,        !
+  ! Sebastian V. Pios, Yanchi Ou, Matheus O. Bispo, Vignesh B. Kumar,         !
+  ! Xin-Yu Tong,                                                              !
+  ! MLatom: A Package for Atomistic Simulations with Machine Learning,        !
+  ! version 3.16.2, Xiamen University, Xiamen, China, 2013-2024.              !
+  !                                                                           !
+  ! The citations for MLatom's interfaces and features shall be eventually    !
+  ! included too. See header.py, ref.json and http://mlatom.com.              !
+  !                                                                           !
+  ! THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS   !
+  ! OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF                !
+  ! MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN !
+  ! NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,  !
+  ! DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR     !
+  ! OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE !
+  ! USE OR OTHER DEALINGS IN THE SOFTWARE.                                    !
+  !                                                                           !
+  !---------------------------------------------------------------------------!
+
+
+ ============================================================================== 
+ MLatom started on 22.12.2024 at 21:56:33
+        with the following options:
+        /scratch/20cy91r19/playground/mlatom-dev/mlatom/mlatom/MLatom.py result_8_crest_best.inp
+
+        Input file content:
+ ______________________________________________________________________________ 
+ir
+AIQM2
+xyzfile=result_8_crest_best.xyz
+ ______________________________________________________________________________ 
+ ============================================================================== 
+ ============================================================================== 
+                      Vibration analysis for molecule      1
+ ============================================================================== 
+ Multiplicity: 1
+ This is a nonlinear molecule
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1         74.6038          6.5446             0.0215                 0.0000
+     2         77.2423          7.5848             0.0267                 0.0001
+     3         81.8002          7.1806             0.0283                 3.2372
+     4         81.8203          7.1800             0.0283                 3.2435
+     5         84.1611          6.3380             0.0265                 3.7036
+     6        120.0906          7.6784             0.0652                 0.0000
+     7        181.2681          2.5897             0.0501                10.2158
+     8        181.2971          2.5847             0.0501                10.2210
+     9        182.5254          2.4210             0.0475                 0.0122
+    10        187.6881          4.2926             0.0891                 0.0003
+    11        212.7247          6.3062             0.1681                 0.0015
+    12        216.8940          1.4968             0.0415                 0.0782
+    13        223.6392          2.2527             0.0664                36.6075
+    14        223.6755          2.2609             0.0666                36.3345
+    15        225.9362          5.9410             0.1787                16.6370
+    16        234.9048          1.1273             0.0367                 0.0073
+    17        250.2422          2.3984             0.0885               146.6809
+    18        250.3047          2.3977             0.0885               146.5264
+    19        266.7106          5.8424             0.2449                 0.0003
+    20        270.0342          6.0431             0.2596                 9.6898
+    21        270.1032          6.0423             0.2597                 9.6891
+    22        287.0812          7.4595             0.3622               171.9941
+    23        472.5702          1.0383             0.1366                 0.0036
+    24        480.2962          1.0478             0.1424                 4.9331
+    25        480.4365          1.0478             0.1425                 4.8706
+    26        534.2422          1.0228             0.1720                 0.4252
+    27        535.3036          1.0674             0.1802               113.5230
+    28        544.2524          1.0462             0.1826                 0.0011
+    29        576.3891          1.0367             0.2029                49.6738
+    30        576.5614          1.0367             0.2030                49.5594
+    31        600.9176          1.0325             0.2197                 0.0216
+    32        666.4958          1.0720             0.2806               509.6797
+    33        666.6703          1.0723             0.2808               510.9325
+    34        683.9851          1.0212             0.2815                 0.1979
+    35        699.8112          1.0525             0.3037                32.2969
+    36        700.0668          1.0523             0.3039                31.2767
+    37        726.4876          1.0728             0.3336              1441.4730
+    38        851.0475          1.0877             0.4642                 0.0010
+    39        877.0286          1.0366             0.4698                 0.0006
+    40        978.8505          1.0376             0.5858               265.8049
+    41        978.9325          1.0376             0.5859               265.8081
+    42       1038.2696          1.0358             0.6579                 0.0043
+    43       1635.5183          1.0726             1.6905                25.6475
+    44       1639.6831          1.0757             1.7040               627.2075
+    45       1639.7345          1.0757             1.7041               626.9814
+    46       1666.0213          1.0675             1.7457                32.6307
+    47       1666.1072          1.0675             1.7459                32.6717
+    48       1668.3209          1.0753             1.7633                 0.0002
+    49       1706.2656          1.0698             1.8350                57.5565
+    50       1718.7465          1.0667             1.8566                 0.0007
+    51       3292.9140          1.0648             6.8025                 0.0027
+    52       3307.6935          1.0650             6.8652                62.5045
+    53       3307.7973          1.0650             6.8656                62.5735
+    54       3354.1886          1.0642             7.0543              3268.4503
+    55       3643.6006          1.0458             8.1798               296.0160
+    56       3643.7986          1.0458             8.1808               295.9289
+    57       3674.1577          1.0453             8.3141                 0.0375
+    58       3686.3832          1.0446             8.3634                 0.0306
+    59       3716.6281          1.0850             8.8303                 0.0157
+    60       3719.5943          1.0849             8.8436                 0.0100
+    61       3761.6952          1.0831             9.0296               868.5666
+    62       3761.7771          1.0830             9.0299               868.2850
+    63       3917.6251          1.0668             9.6465                 1.3058
+    64       3917.9282          1.0672             9.6519                35.6809
+    65       3918.1519          1.0671             9.6517                10.3213
+    66       3918.2980          1.0672             9.6535                30.9394
+ Scale frequencies linearly
+ Scaling factor: 0.962
+   Mode     Frequencies     Reduced masses     Force Constants       IR intensities
+              (cm^-1)            (AMU)           (mDyne/A)              (km/mol)
+     1         71.7689          6.5446             0.0215                 0.0000
+     2         74.3071          7.5848             0.0267                 0.0001
+     3         78.6918          7.1806             0.0283                 3.2372
+     4         78.7111          7.1800             0.0283                 3.2435
+     5         80.9630          6.3380             0.0265                 3.7036
+     6        115.5272          7.6784             0.0652                 0.0000
+     7        174.3799          2.5897             0.0501                10.2158
+     8        174.4078          2.5847             0.0501                10.2210
+     9        175.5894          2.4210             0.0475                 0.0122
+    10        180.5560          4.2926             0.0891                 0.0003
+    11        204.6412          6.3062             0.1681                 0.0015
+    12        208.6520          1.4968             0.0415                 0.0782
+    13        215.1409          2.2527             0.0664                36.6075
+    14        215.1758          2.2609             0.0666                36.3345
+    15        217.3506          5.9410             0.1787                16.6370
+    16        225.9784          1.1273             0.0367                 0.0073
+    17        240.7330          2.3984             0.0885               146.6809
+    18        240.7931          2.3977             0.0885               146.5264
+    19        256.5756          5.8424             0.2449                 0.0003
+    20        259.7729          6.0431             0.2596                 9.6898
+    21        259.8393          6.0423             0.2597                 9.6891
+    22        276.1721          7.4595             0.3622               171.9941
+    23        454.6125          1.0383             0.1366                 0.0036
+    24        462.0449          1.0478             0.1424                 4.9331
+    25        462.1799          1.0478             0.1425                 4.8706
+    26        513.9410          1.0228             0.1720                 0.4252
+    27        514.9621          1.0674             0.1802               113.5230
+    28        523.5708          1.0462             0.1826                 0.0011
+    29        554.4863          1.0367             0.2029                49.6738
+    30        554.6521          1.0367             0.2030                49.5594
+    31        578.0827          1.0325             0.2197                 0.0216
+    32        641.1690          1.0720             0.2806               509.6797
+    33        641.3368          1.0723             0.2808               510.9325
+    34        657.9937          1.0212             0.2815                 0.1979
+    35        673.2184          1.0525             0.3037                32.2969
+    36        673.4643          1.0523             0.3039                31.2767
+    37        698.8811          1.0728             0.3336              1441.4730
+    38        818.7077          1.0877             0.4642                 0.0010
+    39        843.7015          1.0366             0.4698                 0.0006
+    40        941.6542          1.0376             0.5858               265.8049
+    41        941.7331          1.0376             0.5859               265.8081
+    42        998.8154          1.0358             0.6579                 0.0043
+    43       1573.3686          1.0726             1.6905                25.6475
+    44       1577.3751          1.0757             1.7040               627.2075
+    45       1577.4246          1.0757             1.7041               626.9814
+    46       1602.7125          1.0675             1.7457                32.6307
+    47       1602.7951          1.0675             1.7459                32.6717
+    48       1604.9247          1.0753             1.7633                 0.0002
+    49       1641.4275          1.0698             1.8350                57.5565
+    50       1653.4341          1.0667             1.8566                 0.0007
+    51       3167.7833          1.0648             6.8025                 0.0027
+    52       3182.0011          1.0650             6.8652                62.5045
+    53       3182.1010          1.0650             6.8656                62.5735
+    54       3226.7294          1.0642             7.0543              3268.4503
+    55       3505.1438          1.0458             8.1798               296.0160
+    56       3505.3343          1.0458             8.1808               295.9289
+    57       3534.5397          1.0453             8.3141                 0.0375
+    58       3546.3006          1.0446             8.3634                 0.0306
+    59       3575.3962          1.0850             8.8303                 0.0157
+    60       3578.2497          1.0849             8.8436                 0.0100
+    61       3618.7508          1.0831             9.0296               868.5666
+    62       3618.8296          1.0830             9.0299               868.2850
+    63       3768.7553          1.0668             9.6465                 1.3058
+    64       3769.0469          1.0672             9.6519                35.6809
+    65       3769.2621          1.0671             9.6517                10.3213
+    66       3769.4027          1.0672             9.6535                30.9394
+ ============================================================================== 
+                      Thermochemistry for molecule      1
+ ============================================================================== 
+ Standard deviation of NN contribution    :      0.00075694 Hartree         0.47499 kcal/mol
+ NN contribution                          :   -570.51396154 Hartree
+ GFN2-xTB* contribution                   :    -40.66628234 Hartree
+ D4 contribution                          :     -0.00240139 Hartree
+ Total energy                             :   -611.18264530 Hartree
+
+ ZPE-exclusive internal energy at      0 K:      -611.18265 Hartree
+ Zero-point vibrational energy            :         0.20443 Hartree
+ Internal energy                  at   0 K:      -610.97821 Hartree
+ Enthalpy                         at 298 K:      -610.95880 Hartree
+ Gibbs free energy                at 298 K:      -611.02162 Hartree
+
+ Atomization enthalpy             at   0 K:         4.18930 Hartree      2628.82818 kcal/mol
+ ZPE-exclusive atomization energy at   0 K:         4.39374 Hartree      2757.11245 kcal/mol
+ Heat of formation                at 298 K:        -2.13875 Hartree     -1342.08748 kcal/mol
+ * Warning * Heat of formation have high uncertainty!
+
+ ============================================================================== 
+ Wall-clock time: 28.88 s (0.48 min, 0.01 hours)
+
+ MLatom terminated on 22.12.2024 at 21:57:02
+ ============================================================================== 
