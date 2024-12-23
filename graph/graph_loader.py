@@ -3,7 +3,7 @@ import pandas as pd
 import networkx as nx
 
 def read_lines(file_name):
-    '''parse the output from the SchNet evalutation'''
+    
     coordinates_list = []
     predicted_energies = []
     atoms_list = []
